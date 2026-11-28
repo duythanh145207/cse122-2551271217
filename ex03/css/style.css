@@ -1,0 +1,85 @@
+:root {
+  --xanh-bien-dam: #0b3d5c;
+  --xanh-bien-nhat: #7ec8e3;
+  --xanh-bien-dem: #0a5c8a;
+  --trang: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, var(--xanh-bien-nhat), var(--xanh-bien-dem));
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.bai-viet {
+  width: 820px;
+  max-width: 100%;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.bai-viet::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.bai-viet h1 {
+  margin: 0 0 20px;
+  font-size: 26px;
+  text-align: center;
+  color: var(--xanh-bien-dam);
+}
+
+.sapo {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--trang);
+  background: var(--xanh-bien-dam);
+  border-radius: 6px;
+}
+
+.than-bai {
+  margin: 0 0 14px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.than-bai::first-letter {
+  float: left;
+  padding: 0.1rem 0.4rem 0 0;
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 0.85;
+  color: var(--xanh-bien-dam);
+}
+
+.anh-noi {
+  float: right;
+  width: 300px;
+  max-width: 100%;
+  margin: 0 0 14px 18px;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .anh-noi {
+    float: none;
+    display: block;
+    width: 100%;
+    margin: 0 0 14px;
+  }
+}
