@@ -1,0 +1,117 @@
+:root {
+  --xanh: #1565C0;
+  --xanh-dam: #0d3f7a;
+  --trang: #FFFFFF;
+  --vach: #e3ebf5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  min-height: 100vh;
+  background: #EAF0F8;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+.the-cv {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--trang);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cot-trai {
+  padding: 32px 24px;
+  color: var(--trang);
+  text-align: center;
+  background: linear-gradient(180deg, var(--xanh), var(--xanh-dam));
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  font-size: 36px;
+  font-weight: bold;
+  color: var(--xanh);
+  background: var(--trang);
+  border-radius: 50%;
+}
+
+.cot-trai h1 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.chuc-danh {
+  margin: 0 0 24px;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.lien-he {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.cot-phai {
+  padding: 28px 32px;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.cot-phai h3 {
+  margin: 0 0 8px;
+  padding-bottom: 4px;
+  font-size: 16px;
+  color: var(--xanh);
+  border-bottom: 2px solid var(--vach);
+}
+
+.cot-phai p {
+  margin: 0 0 18px;
+}
+
+.ky-nang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.ky-nang li {
+  padding: 4px 14px;
+  font-size: 13px;
+  color: var(--xanh);
+  background: #E3EEFB;
+  border-radius: 999px;
+}
+
+.cot-phai a {
+  color: var(--xanh);
+}
+
+@media (max-width: 640px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+}
