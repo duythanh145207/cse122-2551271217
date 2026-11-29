@@ -1,0 +1,131 @@
+:root {
+  --xanh-co-vit: #0f766e;
+  --xam-nhat: #e2e8f0;
+  --trang: #FFFFFF;
+  --vien: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  min-height: 100vh;
+  background: #EEF3F8;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--trang);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.the-form header {
+  padding: 20px 26px;
+  color: var(--trang);
+  background: var(--xanh-co-vit);
+}
+
+.the-form header h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 14px;
+}
+
+form {
+  padding: 22px 26px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong {
+  margin-bottom: 16px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 14px;
+  background: var(--trang);
+  border: 1px solid var(--vien);
+  border-radius: 6px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--xanh-co-vit);
+  outline-offset: 0;
+}
+
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.dong-nut {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 20px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 0;
+  border-radius: 6px;
+}
+
+.nut-gui {
+  color: var(--trang);
+  background: var(--xanh-co-vit);
+}
+
+.nut-nhap-lai {
+  color: #1e293b;
+  background: var(--xam-nhat);
+}
+
+@media (max-width: 560px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
