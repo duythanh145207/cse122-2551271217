@@ -1,0 +1,114 @@
+:root {
+  --nen-trang: #fff7ed;
+  --vien-khung: #fed7aa;
+  --cam-dam: #c2410c;
+  --do: #dc2626;
+  --nen-loi: #fef2f2;
+  --xanh-la: #16a34a;
+  --trang: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  min-height: 100vh;
+  background: var(--nen-trang);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 28px 32px 32px;
+  background: var(--trang);
+  border: 1px solid var(--vien-khung);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.the-dk h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+  color: var(--cam-dam);
+}
+
+.mo-ta {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.truong {
+  margin-bottom: 14px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.truong input {
+  width: 100%;
+  padding: 11px 12px;
+  font: inherit;
+  font-size: 15px;
+  background: var(--trang);
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+}
+
+.truong input:focus {
+  border-color: var(--cam-dam);
+}
+
+input.loi {
+  background: var(--nen-loi);
+  border: 2px solid var(--do);
+}
+
+input.ok {
+  background: var(--trang);
+  border: 2px solid var(--xanh-la);
+}
+
+.tb {
+  min-height: 18px;
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.tb.loi {
+  color: var(--do);
+}
+
+.tb.ok {
+  color: var(--xanh-la);
+}
+
+button[type="submit"] {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: bold;
+  color: #ffffff;
+  cursor: pointer;
+  background: var(--cam-dam);
+  border: 0;
+  border-radius: 8px;
+}
+
+button[type="submit"]:hover {
+  filter: brightness(1.08);
+}
