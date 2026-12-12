@@ -1,0 +1,143 @@
+:root {
+  --do: #C62828;
+  --do-dam: #8E0000;
+  --vang: #FFE082;
+  --chu: #222222;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: var(--chu);
+  background: #ffffff;
+}
+
+/* Bản đồ vùng: 3 cột x 2 hàng */
+.cong-thong-tin {
+  display: grid;
+  grid-template-columns: 200px 1fr 170px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu   main   qc";
+  min-height: 100vh;
+}
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 20px;
+  background: var(--do) url("../images/nen-banner.jpg") center / cover no-repeat;
+  color: #ffffff;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.banner img {
+  display: block;
+  width: 56px;
+  height: 56px;
+}
+
+.menu {
+  grid-area: menu;
+  background: linear-gradient(to bottom, var(--do), var(--do-dam));
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 14px 16px;
+  font-size: 13px;
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.main {
+  grid-area: main;
+  padding: 18px 22px;
+}
+
+.main h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  color: var(--do);
+}
+
+.thanh-bai {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0 0 18px;
+  padding: 10px 16px 10px 32px;
+  background: var(--vang);
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.noi-dung {
+  padding: 14px 18px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.noi-dung p {
+  margin: 0 0 12px;
+}
+
+.noi-dung .giua {
+  text-align: center;
+  line-height: 1.6;
+}
+
+.qc {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 12px;
+}
+
+.qc img {
+  display: block;
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+/* Thiết bị di động: gộp về 1 cột */
+@media (max-width: 700px) {
+  .cong-thong-tin {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+  .qc {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
