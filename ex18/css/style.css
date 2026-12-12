@@ -1,0 +1,103 @@
+:root {
+  --cam: #E65100;
+  --xanh-la: #2E7D32;
+  --nen-hop: #f4fbf4;
+  --nen-trang: #fffdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: var(--nen-trang);
+  font-family: Georgia, "Times New Roman", serif;
+  color: #222222;
+}
+
+.bai-bao {
+  width: 820px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 30px;
+  font-weight: bold;
+  color: var(--cam);
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.cot-bai p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* Chữ cái đầu rơi: chỉ đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  margin: 4px 8px 0 0;
+  font-size: 3rem;
+  line-height: 0.9;
+  font-weight: bold;
+  color: var(--cam);
+}
+
+.anh {
+  margin: 0;
+}
+
+.anh img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.huong-vi {
+  margin-top: 26px;
+  padding: 14px 20px 8px;
+  background: var(--nen-hop);
+  border: 2px solid var(--xanh-la);
+  border-radius: 8px;
+}
+
+.huong-vi h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-style: italic;
+  color: var(--xanh-la);
+}
+
+.huong-vi ul {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 40px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+  .huong-vi ul {
+    columns: 1;
+  }
+}
