@@ -1,0 +1,145 @@
+:root {
+  --tim: #6d28d9;
+  --tim-nhat: #ede9fe;
+  --hong-nhat: #fde2e2;
+  --do: #b91c1c;
+  --xam: #9ca3af;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  min-height: 100vh;
+  background: #f3effc;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.ung-dung {
+  width: 600px;
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  padding: 18px 24px;
+  background: var(--tim);
+  color: #ffffff;
+}
+
+header h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+header p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.92;
+}
+
+.thanh-nhap {
+  display: flex;
+  gap: 12px;
+  padding: 18px 24px;
+  border-bottom: 1px solid #f1eefb;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  padding: 11px 14px;
+  font: inherit;
+  font-size: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+}
+
+.thanh-nhap input:focus {
+  border-color: var(--tim);
+}
+
+.nut-them {
+  padding: 0 22px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  cursor: pointer;
+  background: var(--tim);
+  border: 0;
+  border-radius: 8px;
+}
+
+.nut-them:hover {
+  filter: brightness(1.1);
+}
+
+.ds-viec {
+  margin: 0;
+  padding: 0 24px;
+  list-style: none;
+}
+
+.ds-viec li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  cursor: pointer;
+  border-bottom: 1px dashed var(--tim-nhat);
+}
+
+.o-kiem {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border: 2px solid #a78bfa;
+  border-radius: 5px;
+}
+
+.ten-viec {
+  flex: 1;
+  font-size: 14px;
+}
+
+li.done .o-kiem {
+  background: var(--tim);
+  border-color: var(--tim);
+}
+
+li.done .ten-viec {
+  color: var(--xam);
+  text-decoration: line-through;
+}
+
+.nut-xoa {
+  padding: 5px 12px;
+  font: inherit;
+  font-size: 12px;
+  color: var(--do);
+  cursor: pointer;
+  background: var(--hong-nhat);
+  border: 0;
+  border-radius: 6px;
+}
+
+.nut-xoa:hover {
+  filter: brightness(0.96);
+}
+
+.chan-trang {
+  margin: 0;
+  padding: 20px 24px 24px;
+  font-size: 13px;
+  color: #6b7280;
+}
