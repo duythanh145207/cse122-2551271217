@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter: 13 hiệu ứng trên một bức ảnh hoa hồng">
+  <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave) -->
+  <svg class="svg-an" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="song" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.045" numOctaves="2" seed="3" result="nhieu"/>
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="16" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <main class="phong-thi-nghiem">
+    <section class="khung-anh">
+      <img class="anh" src="images/hoahong.gif" width="320" height="280" alt="Hoa hồng">
+      <p class="chu-nghe-thuat">Special For You</p>
+    </section>
+
+    <fieldset class="thanh-nut">
+      <legend class="chi-doc-man-hinh">Chọn hiệu ứng ảnh</legend>
+        <label class="nut"><input type="radio" name="hieu-ung" id="gray" checked><span>Gray</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="xray"><span>Xray</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="invert"><span>Invert</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="flip-h"><span>FlipH</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="flip-v"><span>FlipV</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="glow"><span>Glow</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="shadow"><span>Shadow</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="bold-shadow"><span>Bold Shadow</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="drop-shadow"><span>DropShadow</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="blur"><span>Blur</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="wave"><span>Wave</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="mask"><span>Mask</span></label>
+        <label class="nut"><input type="radio" name="hieu-ung" id="alpha"><span>Alpha</span></label>
+    </fieldset>
+  </main>
+
+  <footer>
+    <p>Môn CSE122 · Bài 20 · Sinh viên: 2551271217</p>
+  </footer>
+</body>
+</html>
