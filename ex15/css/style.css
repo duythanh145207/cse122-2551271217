@@ -1,0 +1,150 @@
+:root {
+  --nen-trang: #e8ecf3;
+  --chu: #37474f;
+  --vo: #111827;
+  --nen-man-hinh: #022c22;
+  --chu-man-hinh: #4ade80;
+  --nut-so: #25313f;
+  --nut-toan-tu: #0d6efd;
+  --nut-xoa: #dc2626;
+  --nut-bang: #16a34a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--chu);
+  background: var(--nen-trang);
+}
+
+.maytinh {
+  width: 320px;
+  max-width: 100%;
+  padding: 16px;
+  background: var(--vo);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+  min-height: 96px;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 4px;
+  text-align: right;
+  font-family: "Courier New", Courier, monospace;
+  color: var(--chu-man-hinh);
+  background: var(--nen-man-hinh);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.phep-tinh {
+  min-height: 20px;
+  font-size: 16px;
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+.ket-qua.dai {
+  font-size: 22px;
+}
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.nut {
+  padding: 16px 0;
+  font-size: 20px;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: filter 0.1s, transform 0.05s;
+}
+
+.nut:hover {
+  filter: brightness(1.15);
+}
+
+.nut:active {
+  transform: scale(0.96);
+}
+
+.nut:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.so {
+  background: var(--nut-so);
+}
+
+.so-khong {
+  grid-column: span 2;
+}
+
+.toan-tu {
+  background: var(--nut-toan-tu);
+}
+
+.xoa {
+  background: var(--nut-xoa);
+}
+
+.bang {
+  background: var(--nut-bang);
+}
+
+footer {
+  font-size: 13px;
+  color: var(--chu);
+}
+
+@media (max-width: 360px) {
+  .maytinh {
+    padding: 12px;
+  }
+
+  .nut {
+    padding: 14px 0;
+    font-size: 18px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #0b0f14;
+    --chu: #cfd8dc;
+  }
+
+  .maytinh {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 0 1px #1f2937;
+  }
+}
