@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Máy tính bỏ túi đơn giản: cộng, trừ, nhân, chia, phần trăm và ngoặc, hỗ trợ cả bàn phím">
+  <title>Máy tính bỏ túi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="maytinh">
+    <div class="man-hinh">
+      <div class="phep-tinh" id="phep-tinh"></div>
+      <div class="ket-qua" id="ket-qua" aria-live="polite">0</div>
+    </div>
+
+    <div class="ban-phim">
+      <button type="button" class="nut xoa" data-hanh-dong="xoa-het" aria-label="Xóa hết">C</button>
+      <button type="button" class="nut toan-tu" data-hanh-dong="ngoac" aria-label="Dấu ngoặc">( )</button>
+      <button type="button" class="nut toan-tu" data-gia-tri="%" aria-label="Phần trăm">%</button>
+      <button type="button" class="nut toan-tu" data-gia-tri="÷" aria-label="Chia">÷</button>
+
+      <button type="button" class="nut so" data-gia-tri="7">7</button>
+      <button type="button" class="nut so" data-gia-tri="8">8</button>
+      <button type="button" class="nut so" data-gia-tri="9">9</button>
+      <button type="button" class="nut toan-tu" data-gia-tri="×" aria-label="Nhân">×</button>
+
+      <button type="button" class="nut so" data-gia-tri="4">4</button>
+      <button type="button" class="nut so" data-gia-tri="5">5</button>
+      <button type="button" class="nut so" data-gia-tri="6">6</button>
+      <button type="button" class="nut toan-tu" data-gia-tri="−" aria-label="Trừ">−</button>
+
+      <button type="button" class="nut so" data-gia-tri="1">1</button>
+      <button type="button" class="nut so" data-gia-tri="2">2</button>
+      <button type="button" class="nut so" data-gia-tri="3">3</button>
+      <button type="button" class="nut toan-tu" data-gia-tri="+" aria-label="Cộng">+</button>
+
+      <button type="button" class="nut so so-khong" data-gia-tri="0">0</button>
+      <button type="button" class="nut so" data-gia-tri="." aria-label="Dấu chấm thập phân">.</button>
+      <button type="button" class="nut bang" data-hanh-dong="tinh" aria-label="Bằng">=</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>Môn CSE122 · Bài 15 · Sinh viên: 2551271217</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
