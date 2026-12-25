@@ -1,0 +1,119 @@
+:root {
+  --nen-trang: #f8fafc;
+  --chu: #0f172a;
+  --chu-phu: #64748b;
+  --bong: rgba(15, 23, 42, 0.18);
+  --nen-o: #e2e8f0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 32px 20px 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--chu);
+  background: var(--nen-trang);
+}
+
+.dau-trang {
+  text-align: center;
+}
+
+.dau-trang h1 {
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+
+.dau-trang p {
+  font-size: 16px;
+  color: var(--chu-phu);
+}
+
+/* Lưới 3 cột, khung tối đa 1000px */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Ô chứa ảnh: overflow hidden giữ ảnh phóng to không tràn ra ngoài góc bo */
+.o-anh {
+  position: relative;
+  overflow: hidden;
+  background: var(--nen-o);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px var(--bong);
+}
+
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transform: scale(1.02);
+  transition: transform 0.4s ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.12);
+}
+
+/* Lớp phủ chú thích ở đáy ảnh */
+.lop-phu {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 10px 14px;
+  font-size: 16px;
+  color: #ffffff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+
+footer {
+  margin-top: auto;
+  text-align: center;
+  font-size: 13px;
+  color: var(--chu-phu);
+}
+
+@media (max-width: 760px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dau-trang h1 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #0b1120;
+    --chu: #f1f5f9;
+    --chu-phu: #94a3b8;
+    --bong: rgba(0, 0, 0, 0.55);
+    --nen-o: #1e293b;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img {
+    transition: none;
+  }
+}
