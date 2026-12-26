@@ -1,0 +1,220 @@
+:root {
+  --nen-trang: #ffffff;
+  --nen-bang-1: #f8fafc;
+  --nen-bang-2: #eef2ff;
+  --vien-bang: #e2e8f0;
+  --nen-the: #ffffff;
+  --vien: #e2e8f0;
+  --chu: #1e293b;
+  --chu-phu: #64748b;
+  --cham: #4f46e5;
+  --bong-hot: rgba(79, 70, 229, 0.22);
+  --nen-tag: #eef2ff;
+  --chu-tag: #4338ca;
+  --nen-nut: #f1f5f9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px 16px 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--chu);
+  background: var(--nen-trang);
+}
+
+.bang-gia {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 44px 40px 52px;
+  background: linear-gradient(160deg, var(--nen-bang-1), var(--nen-bang-2));
+  border: 1px solid var(--vien-bang);
+  border-radius: 16px;
+}
+
+.dau-bang {
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.dau-bang h1 {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.dau-bang p {
+  font-size: 14px;
+  color: var(--chu-phu);
+}
+
+/* Lưới 3 gói: các thẻ cao bằng nhau nhờ align-items: stretch */
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* Thẻ là cột Flexbox: danh sách quyền lợi flex: 1 đẩy nút xuống đáy */
+.plan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 26px 22px;
+  text-align: center;
+  background: var(--nen-the);
+  border: 1px solid var(--vien);
+  border-radius: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+/* Gói nổi bật (Pro) */
+.plan.hot {
+  padding: 25px 21px; /* bù 1px vì viền dày 2px, để nút vẫn thẳng hàng với hai thẻ kia */
+  border: 2px solid var(--cham);
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px var(--bong-hot);
+}
+
+.plan.hot:hover {
+  transform: translateY(-14px);
+  box-shadow: 0 22px 46px var(--bong-hot);
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--chu-tag);
+  background: var(--nen-tag);
+  border-radius: 999px;
+}
+
+.plan h2 {
+  margin: 14px 0 8px;
+  font-size: 18px;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--chu);
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--chu-phu);
+}
+
+.quyen-loi {
+  flex: 1;
+  margin: 18px 0 24px;
+  list-style: none;
+}
+
+.quyen-loi li {
+  padding: 5px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.nut {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--chu);
+  background: var(--nen-nut);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+
+.nut:hover {
+  filter: brightness(0.95);
+}
+
+.nut-chinh {
+  color: #ffffff;
+  background: var(--cham);
+}
+
+.nut-chinh:hover {
+  filter: brightness(1.1);
+}
+
+.nut:focus-visible {
+  outline: 3px solid var(--cham);
+  outline-offset: 2px;
+}
+
+footer {
+  margin-top: auto;
+  text-align: center;
+  font-size: 13px;
+  color: var(--chu-phu);
+}
+
+/* Màn hình hẹp: 1 cột và bỏ nâng cao của gói Pro */
+@media (max-width: 768px) {
+  .bang-gia {
+    padding: 28px 18px 32px;
+  }
+
+  .plans {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.hot,
+  .plan.hot:hover {
+    transform: none;
+  }
+
+  .plan:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #0b1120;
+    --nen-bang-1: #111827;
+    --nen-bang-2: #1e1b4b;
+    --vien-bang: #1f2937;
+    --nen-the: #1e293b;
+    --vien: #334155;
+    --chu: #f1f5f9;
+    --chu-phu: #94a3b8;
+    --cham: #6366f1;
+    --bong-hot: rgba(99, 102, 241, 0.35);
+    --nen-tag: #312e81;
+    --chu-tag: #c7d2fe;
+    --nen-nut: #334155;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan,
+  .nut {
+    transition: none;
+  }
+}
