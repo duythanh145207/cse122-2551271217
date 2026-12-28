@@ -1,0 +1,47 @@
+/* Bài 30 - Bảng điều khiển quản trị (Bootstrap 6)
+   CSS của Bootstrap 6 nằm trong @layer nên quy tắc ở đây luôn thắng tiện ích. */
+
+.sidebar {
+  width: 230px;
+}
+
+.progress {
+  --bs-progress-height: 6px;
+}
+
+/* Cột nội dung được phép co lại, không đẩy trang tràn ngang */
+main.col {
+  min-width: 0;
+}
+
+/* Màn hình hẹp: sidebar trải rộng cả hàng, nằm phía trên nội dung */
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+  .sidebar .nav {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+  .sidebar .nav-link {
+    width: auto !important;
+  }
+}
+
+/* Chế độ tối theo hệ thống */
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: #0f172a !important;
+    color: #e2e8f0;
+  }
+  .card,
+  .card-header,
+  .list-group-item {
+    background-color: #1e293b !important;
+    border-color: #334155;
+    color: #f1f5f9;
+  }
+  .fg-3 {
+    color: #94a3b8 !important;
+  }
+}
