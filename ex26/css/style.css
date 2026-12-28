@@ -1,0 +1,24 @@
+.club-card {
+  max-width: 720px;
+}
+
+/* Chế độ tối theo hệ thống */
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: #0f172a !important;
+    color: #e2e8f0;
+  }
+  .club-card {
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #f1f5f9;
+  }
+  .club-card .form-control {
+    background-color: #0f172a;
+    border-color: #475569;
+    color: #f1f5f9;
+  }
+  .fg-3 {
+    color: #94a3b8 !important;
+  }
+}
