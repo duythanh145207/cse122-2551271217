@@ -1,0 +1,27 @@
+/* Bài 28 - Carousel và Tabs (Bootstrap 6)
+   Bootstrap lo phần lớn giao diện, file này chỉ bổ sung vài chỗ. */
+
+.container {
+  max-width: 900px;
+}
+
+.carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
+
+/* Chế độ tối theo hệ thống */
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: #0f172a !important;
+    color: #e2e8f0;
+  }
+  .tab-content {
+    background-color: #1e293b !important;
+    border-color: #334155 !important;
+    color: #f1f5f9;
+  }
+  .fg-3 {
+    color: #94a3b8 !important;
+  }
+}
